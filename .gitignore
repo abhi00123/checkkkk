@@ -1,0 +1,16 @@
+# Crawl results: screenshots, saved Google pages, JSON, logs, Excel
+output/
+output_archive/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Temporary and editor files
+*.tmp
+~$*.xlsx
+.vscode/
+.idea/
